@@ -43,7 +43,7 @@ export default function Charts({ sessions }) {
           </div>
         )}
         <ResponsiveContainer width="100%" height={250}>
-          <BarChart data={data}>
+          <BarChart data={data} margin={{ top: 10, right: 5, bottom: 0, left: 0 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#333" vertical={false} />
             <XAxis dataKey="dateLabel" stroke="#8e8e93" tick={{ fontSize: 12 }} />
             <YAxis stroke="#8e8e93" unit=" km" tick={{ fontSize: 12 }} />
@@ -64,7 +64,7 @@ export default function Charts({ sessions }) {
       <div className="chart-card">
         <h3>Pace <span className="chart-subtitle">lower is faster</span></h3>
         <ResponsiveContainer width="100%" height={250}>
-          <LineChart data={data}>
+          <LineChart data={data} margin={{ top: 10, right: 5, bottom: 0, left: 0 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#333" vertical={false} />
             <XAxis dataKey="dateLabel" stroke="#8e8e93" tick={{ fontSize: 12 }} />
             <YAxis
@@ -91,7 +91,7 @@ export default function Charts({ sessions }) {
       <div className="chart-card">
         <h3>Heart Rate</h3>
         <ResponsiveContainer width="100%" height={260}>
-          <LineChart data={data}>
+          <LineChart data={data} margin={{ top: 10, right: 5, bottom: 0, left: 0 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#333" vertical={false} />
             <XAxis dataKey="dateLabel" stroke="#8e8e93" tick={{ fontSize: 12 }} />
             <YAxis stroke="#8e8e93" unit=" bpm" tick={{ fontSize: 12 }} />
