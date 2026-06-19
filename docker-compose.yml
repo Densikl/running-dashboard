@@ -1,0 +1,9 @@
+services:
+  cardio-coach:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./src:/app/src
+      - ./index.html:/app/index.html
+      - ./data:/app/data
